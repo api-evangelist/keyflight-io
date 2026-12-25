@@ -64,5 +64,32 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-KeyFlight PNR Converter is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://keyflight.io/
+KeyFlight PNR Converter provides a free dummy flight ticket generator and PNR reservation service. Users can quickly create a realistic flight itinerary, complete with airline details, departure and arrival times, airport codes, and a verifiable PNR number. The service is aimed at visa applicants and travelers needing a temporary reservation for embassy or travel documentation, offering tickets that are valid for short periods (typically 1‑3 days) and can be customized for various travel scenarios. It also includes sample hotel bookings and other travel‑related details to enhance the realism of the generated documents.
+
+**Areas:** Flight · Visa · PNR · DummyTicket · Travel
+
+## KeyFlight PNR Converter on APIs.io
+
+Everything profiled for KeyFlight PNR Converter is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/keyflight-io/](https://apis.io/providers/keyflight-io/)** — or go straight to one of the APIs or properties below.
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://keyflight.io/)
+
+## API Evangelist rating
+
+Not yet rated. See [apis.io/providers/keyflight-io/](https://apis.io/providers/keyflight-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for KeyFlight PNR Converter: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/keyflight-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
