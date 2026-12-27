@@ -66,21 +66,117 @@
 
 KeyFlight PNR Converter provides a free dummy flight ticket generator and PNR reservation service. Users can quickly create a realistic flight itinerary, complete with airline details, departure and arrival times, airport codes, and a verifiable PNR number. The service is aimed at visa applicants and travelers needing a temporary reservation for embassy or travel documentation, offering tickets that are valid for short periods (typically 1‑3 days) and can be customized for various travel scenarios. It also includes sample hotel bookings and other travel‑related details to enhance the realism of the generated documents.
 
-**Areas:** Flight · Visa · PNR · DummyTicket · Travel
+**Areas:** Flights · Visa · PNR · Dummy Ticket · Travel
 
 ## KeyFlight PNR Converter on APIs.io
 
 Everything profiled for KeyFlight PNR Converter is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/keyflight-io/](https://apis.io/providers/keyflight-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [KeyFlight PNR Converter PNR API](https://apis.io/apis/keyflight-io/keyflight-io-pnr-api/) — The PNR API from KeyFlight PNR Converter, for pnr.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [KeyFlight PNR Converter Agentic Access](https://apis.io/agentic-access/keyflight-io/keyflight-io-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [DecodeRequest](https://apis.io/schemas/keyflight-io/keyflight-io-decode-request/)
+- [DecodeResponse](https://apis.io/schemas/keyflight-io/keyflight-io-decode-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Keyflight Io Context](https://apis.io/jsonld/keyflight-io/keyflight-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [KeyFlight PNR Converter API Rules](https://apis.io/rules/keyflight-io/keyflight-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [KeyFlight PNR Converter Authentication](https://apis.io/security/keyflight-io/keyflight-io-authentication/)
+- [KeyFlight PNR Converter Domain Security](https://apis.io/security/keyflight-io/keyflight-io-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://keyflight.io/)
+- [Documentation](https://keyflight.io/pnr-api)
+- [Blog](https://keyflight.io/blog)
+- [Terms of service](https://keyflight.io/terms-of-service)
+- [Privacy policy](https://keyflight.io/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/keyflight-io/](https://apis.io/providers/keyflight-io/).
+**Kin Score 2.4** — minimal · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 51.8 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 1.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/keyflight-io/](https://apis.io/providers/keyflight-io/).
 
 ## How this profile is made
 
